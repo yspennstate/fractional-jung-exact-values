@@ -1,0 +1,5 @@
+k=2 rho=0.004 eps=1.0e-5 n=14 diam-1=0.0 min MEC radius over (k+1)-subsets - 1/4 = 1.5e-10
+k=2 rho=0.004 eps=0.0 n=14 diam-1=0.0 min MEC radius over (k+1)-subsets - 1/4 = -5.8340768e-62
+k=3 rho=0.0015 eps=1.0e-6 n=21 diam-1=0.0 min MEC radius over (k+1)-subsets - 1/4 = 1.5e-12
+k=3 rho=0.0015 eps=0.0 n=21 diam-1=0.0 min MEC radius over (k+1)-subsets - 1/4 = -5.8340768e-62
+ALL PASS

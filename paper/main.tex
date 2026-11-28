@@ -1,0 +1,339 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1.15in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\renewcommand{\thetheorem}{\Alph{theorem}}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\nolinkurl{#1}}}
+\setlength{\emergencystretch}{2.5em}
+
+\begin{document}
+
+\title[Exact values in a fractional Jung problem]{Exact values in a fractional Jung problem}
+\author{Yitzchak Shmalo}
+\date{27 November 2026}
+\hypersetup{pdftitle={Exact values in a fractional Jung problem},pdfauthor={Yitzchak Shmalo}}
+\address{Einstein Institute of Mathematics, The Hebrew University of Jerusalem, Jerusalem, Israel}
+\email{yspennstate@gmail.com}
+\subjclass[2020]{52C10, 52A10, 52C15}
+\keywords{Jung's theorem, partial covering, point sets of unit diameter, universal cover}
+
+\begin{abstract}
+For a planar set of $n$ points of diameter at most $1$, let $N_n(r)$ be the largest $k$ such that every such set has
+$k$ of its points in some closed disk of radius $r$. Bezdek and Henderschedt determined $N_n(1/4)$ for $n$ not divisible
+by $7$ and showed $N_{7k}(1/4)\in\{k,k+1\}$. We prove $N_{7k}(1/4)=k$ for every $k\ge 2$, so that
+$N_n(1/4)=\lceil n/7\rceil$ for all $n\ne 7$, while $N_7(1/4)=2$ by a theorem of Bateman and Erd\H{o}s. We also prove
+$N_n(\sqrt2/4)=\lfloor n/4\rfloor+1$ for every $n$, which settles the case $4\mid n$ left open by Bezdek and
+Henderschedt, and $N_n(r)=\lceil 2n/3\rceil$ for $2/\sqrt{13}\le r<1/\sqrt3$, where the previous lower bound was $n/2$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Jung's theorem in the plane~\cite{Ju01,Ju10} says that every planar set of diameter $1$ lies in a closed disk of
+radius $1/\sqrt3$. Bezdek and Henderschedt~\cite{BH} asked how many points of a finite set can be covered by a smaller
+disk. For $n\ge1$ and $r>0$ let $N_n(r)$ be the largest integer $k$ such that every set of $n$ points in the plane of
+diameter at most $1$ has at least $k$ of its points in some closed disk of radius $r$. The lower bounds in~\cite{BH} hold
+for multisets as well, and several of the extremal examples there place many points at one location. All examples below
+consist of distinct points, and all lower bounds hold for multisets.
+
+The function $N_n$ is non-decreasing in $r$, and $N_n(r)=n$ for $r\ge 1/\sqrt3$. Bezdek and
+Henderschedt~\cite[Theorem~3]{BH} proved
+\[
+  N_n(1/4)=\lceil n/7\rceil \quad (7\nmid n),\qquad N_{7k}(1/4)\in\{k,k+1\}.
+\]
+The lower bound $\lceil n/7\rceil$ holds for every $n$. It comes from a covering of the regular hexagon of width $1$ by
+seven disks of radius $1/4$~\cite[Figure~1]{BH}, which Bezdek and Henderschedt take from the work of Liu~\cite{Li22} on
+coverings of a hexagon by congruent disks; this hexagon contains a congruent copy of every set of diameter $1$ by a
+theorem of P\'al~\cite{Pa20}. For $k=1$ the upper value is the right one. Bateman and Erd\H{o}s~\cite[Theorem~3]{BE51}
+proved that seven points in the plane whose mutual distances are all at least $1$ have diameter at least $2$. After
+scaling, seven points of diameter at most $1$ always include two at distance at most $1/2$, and with~\cite{BH} this
+gives $N_7(1/4)=2$.
+Bezdek and Henderschedt call the determination of $N_{7k}(1/4)$ for the other multiples of seven an important but
+formidable task~\cite[Section~5, item~2]{BH}. Our first result settles it.
+
+\begin{theorem}\label{thm:quarter}
+For every $k\ge2$, $N_{7k}(1/4)=k$. Consequently $N_n(1/4)=\lceil n/7\rceil$ for every $n\ne7$, and $N_7(1/4)=2$.
+\end{theorem}
+
+At $r=\sqrt2/4$, the circumradius of a square of side $1/2$, Bezdek and Henderschedt~\cite[Proposition~2]{BH} showed
+$N_n(\sqrt2/4)=\lceil n/4\rceil$ for $4\nmid n$ and $N_{4k}(\sqrt2/4)\in\{k,k+1\}$; the upper bound
+$N_n(\sqrt2/4)\le\lfloor n/4\rfloor+1$ for every $n$ is the case $r=\sqrt2/4$ of their Proposition~4, which uses $n$
+equally spaced points on a circle of diameter $1$. For $n=4k$ a closed quarter of that circle contains $k+1$ of the
+points and lies in a disk of radius $\sqrt2/4$, so this example gives the upper bound $k+1$ and no better.
+
+\begin{theorem}\label{thm:square}
+For every $n\ge1$, $N_n(\sqrt2/4)=\lfloor n/4\rfloor+1$. In particular $N_{4k}(\sqrt2/4)=k+1$.
+\end{theorem}
+
+For $1/2\le r<1/\sqrt3$ the balanced distribution of points at the vertices of an equilateral triangle of side $1$
+gives $N_n(r)\le\lceil 2n/3\rceil$~\cite[Proposition~3]{BH}, and cutting P\'al's hexagon into two pentagons gives
+$N_n(r)\ge n/2$ for $r\ge\sqrt{13/48}$~\cite[Proposition~6]{BH}. On a subinterval the upper bound is the value.
+
+\begin{theorem}\label{thm:twothirds}
+For $2/\sqrt{13}\le r<1/\sqrt3$ and every $n\ge1$, $N_n(r)=\lceil 2n/3\rceil$.
+\end{theorem}
+
+To four decimal places, $2/\sqrt{13}=0.5547$ and $1/\sqrt3=0.5774$. The limits $\lim_n N_n(r)/n$ studied in~\cite{BH} were determined there to be $1/7$ at $r=1/4$ and $1/4$
+at $r=\sqrt2/4$, and Theorem~\ref{thm:twothirds} gives the limit $2/3$ on $[2/\sqrt{13},1/\sqrt3)$, where
+\cite{BH} has the bounds $1/2$ and $2/3$. What is new is the exact value of $N_n(r)$ at these radii for every $n$.
+
+Throughout, $D(c,r)$ is the closed disk with centre $c$ and radius $r$, $|x|$ is the Euclidean norm, and for a finite
+set $S$ we write $R(S)$ for the radius of the smallest closed disk containing $S$. A set of at least two points has a
+unique smallest enclosing disk; its boundary contains two points of $S$ that are diametrically opposite, or three points
+of $S$ forming an acute triangle.
+
+\section{Quarter rectangles}\label{sec:sq}
+
+\begin{proof}[Proof of Theorem~\ref{thm:square}]
+The upper bound is~\cite[Proposition~4]{BH}. We include the short argument for completeness. Let $P$ consist of $n$
+equally spaced points on the circle $|x|=1/2$; its diameter is at most $1$. Let $D=D(c,\sqrt2/4)$. If
+$D\cap\{|x|=1/2\}$ is nonempty, write $c=|c|(\cos\varphi,\sin\varphi)$. A point $\tfrac12(\cos t,\sin t)$ lies in $D$
+exactly when $|c|\cos(t-\varphi)\ge a$, where $a=|c|^2+\tfrac18>0$. So the points of the circle in
+$D$ form a closed arc $|t-\varphi|\le\beta$ with $\beta<\pi/2$, and the chord joining its endpoints lies in $D$, so
+$\sin\beta\le 2\cdot\sqrt2/4$, that is $\beta\le\pi/4$. A closed arc of angular length at most $\pi/2$ contains at most
+$\lfloor n/4\rfloor+1$ of $n$ equally spaced points.
+
+For the lower bound let $P$ be a set (or multiset) of $n$ points of diameter at most $1$ and fix $p\in P$. For a unit
+vector $u$ put
+\[
+  f(u)=\langle p,u\rangle-\tfrac12\Bigl(\max_{x\in P}\langle x,u\rangle+\min_{x\in P}\langle x,u\rangle\Bigr).
+\]
+Then $f$ is continuous on the unit circle and $f(-u)=-f(u)$, so $f(u)=0$ for some $u$. Let $Q$ be the rectangle
+$\{x:\ \min_P\langle\cdot,u\rangle\le\langle x,u\rangle\le\max_P\langle\cdot,u\rangle,\
+\min_P\langle\cdot,u^\perp\rangle\le\langle x,u^\perp\rangle\le\max_P\langle\cdot,u^\perp\rangle\}$, where $u^\perp$ is
+$u$ rotated by a right angle. Its sides have length at most $1$, since $P$ has diameter at most $1$, and $P\subset Q$.
+The two lines through the centre of $Q$ parallel to its sides cut $Q$ into four closed rectangles with sides at most
+$1/2$, each contained in a closed disk of radius $\sqrt2/4$. Since $f(u)=0$, the point $p$ lies on the line through the
+centre perpendicular to $u$, hence in at least two of the four rectangles, while every other point of $P$ lies in at
+least one. The four numbers of points sum to at least $n+1$, so one rectangle, and hence one disk of radius $\sqrt2/4$,
+contains at least $\lceil (n+1)/4\rceil=\lfloor n/4\rfloor+1$ points of $P$.
+\end{proof}
+
+\section{Disks of radius one quarter}\label{sec:qu}
+
+\begin{lemma}\label{lem:lip}
+Let $S=\{x_1,\dots,x_m\}$ and $S'=\{x_1',\dots,x_m'\}$ with $|x_i-x_i'|\le\delta$ for all $i$. Then
+$|R(S)-R(S')|\le\delta$.
+\end{lemma}
+
+\begin{proof}
+If $S\subset D(c,R(S))$ then $S'\subset D(c,R(S)+\delta)$, so $R(S')\le R(S)+\delta$, and symmetrically.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:quarter}]
+The lower bound $N_{7k}(1/4)\ge k$ is~\cite[Theorem~3]{BH}, so it suffices, for each $k\ge2$, to give a set $P$ of $7k$
+distinct points of diameter $1$ in which no closed disk of radius $1/4$ contains $k+1$ points.
+
+Let $e_i=(\cos(2\pi i/6k),\sin(2\pi i/6k))$ and $u_i=\tfrac12e_i$ for $0\le i<6k$, and let $s_i=(-1)^{\lfloor i/k\rfloor}$.
+For $0<\varepsilon$ and $0<\rho<1/4$ put
+\[
+  p_i=\bigl(\tfrac12+\varepsilon s_i\bigr)e_i\quad(0\le i<6k),\qquad
+  q_j=\rho\bigl(\cos(2\pi j/k),\sin(2\pi j/k)\bigr)\quad(0\le j<k),
+\]
+and $P=\{p_i\}\cup\{q_j\}$. The constants are chosen as follows. For $i\ne i'$ the set $\{0,u_i,u_{i'}\}$ has
+$R>1/4$: the only closed disk of radius $1/4$ containing $0$ and $u_i$ is $D(u_i/2,1/4)$, and the only point of the
+circle $|x|=1/2$ in it is $u_i$. Let $\gamma>0$ be the minimum of $R(\{0,u_i,u_{i'}\})-1/4$ over $i\ne i'$. Choose
+$\rho<\gamma/2$, and then $\varepsilon$ with
+\[
+  \varepsilon<\gamma/2,\qquad \varepsilon<\tfrac14-\sqrt{\tfrac1{16}-\rho^2},\qquad
+  (1+2\varepsilon)\cos\bigl(\pi/6k\bigr)\le1 .
+\]
+
+\emph{Diameter.} Since $s_{i+3k}=-s_i$, the points $p_i$ and $p_{i+3k}$ lie on opposite rays at distances summing to
+$1$, so $|p_i-p_{i+3k}|=1$. Two outer points that are not opposite subtend an angle at most $\pi-2\pi/6k$ at the origin
+and have norms at most $\tfrac12+\varepsilon$, so their distance is at most $(1+2\varepsilon)\cos(\pi/6k)\le1$. An
+outer and an inner point are at distance at most $\tfrac12+\varepsilon+\rho<1$, and two inner points at distance at
+most $2\rho<1$. So $P$ has diameter $1$, and its points are distinct.
+
+\emph{Outer points.} Split the indices into the $k$ classes $\{a,a+k,\dots,a+5k\}$, $0\le a<k$. Within a class the
+points are $60^\circ$ apart and $s_{a+mk}=(-1)^{m}s_a$, so consecutive points of a class (including the pair
+$m=5$, $m=0$, as $6$ is even) have norms $\tfrac12+\varepsilon$ and $\tfrac12-\varepsilon$; their squared distance is
+\[
+  \bigl(\tfrac12+\varepsilon\bigr)^2+\bigl(\tfrac12-\varepsilon\bigr)^2-\bigl(\tfrac12+\varepsilon\bigr)
+  \bigl(\tfrac12-\varepsilon\bigr)=\tfrac14+3\varepsilon^2>\tfrac14 .
+\]
+Non-consecutive points of a class subtend $120^\circ$ or $180^\circ$ and are farther apart. A closed disk of radius
+$1/4$ has diameter $1/2$, so it contains at most one point of each class, hence at most $k$ outer points.
+
+\emph{One inner point and two outer points.} For $i\ne i'$ and any $j$, the points $q_j,p_i,p_{i'}$ are within
+$\max(\rho,\varepsilon)<\gamma/2$ of $0,u_i,u_{i'}$, so by Lemma~\ref{lem:lip}
+$R(\{q_j,p_i,p_{i'}\})>1/4+\gamma/2>1/4$. A disk of radius $1/4$ that contains an inner point therefore contains at most
+one outer point.
+
+\emph{All inner points.} Suppose $D(c,1/4)$ contains every $q_j$. The $q_j$ have mean $0$ because $k\ge2$, so
+\[
+  \tfrac{k}{16}\ \ge\ \sum_{j}|q_j-c|^2\ =\ k\rho^2+k|c|^2 ,
+\]
+and $|c|\le\sqrt{1/16-\rho^2}$. Every point of the disk then has norm at most $\tfrac14+\sqrt{1/16-\rho^2}<
+\tfrac12-\varepsilon$, so the disk contains no outer point.
+
+A closed disk of radius $1/4$ therefore contains at most $k$ outer points if it contains no inner point, at most
+$(k-1)+1$ points if it contains between $1$ and $k-1$ inner points, and exactly the $k$ inner points if it contains all
+of them. So no such disk contains $k+1$ points of $P$, and $N_{7k}(1/4)\le k$.
+
+Together with~\cite[Theorem~3]{BH} this gives $N_n(1/4)=\lceil n/7\rceil$ for every $n$ other than $7$, and
+$N_7(1/4)=2$ is the theorem of Bateman and Erd\H{o}s~\cite{BE51}.
+\end{proof}
+
+\begin{remark}
+The perturbation of the radii is needed. For $\varepsilon=0$ the $k+1$ consecutive outer points $p_i,\dots,p_{i+k}$
+lie on an arc of $60^\circ$ of the circle $|x|=1/2$, whose endpoints are at distance $1/2$, and the closed disk having
+these endpoints as a diameter contains the whole arc. The step that uses $k\ge2$ is the last one: for $k=1$ a disk of
+radius $1/4$ can contain the inner point and one outer point, which is consistent with $N_7(1/4)=2$.
+\end{remark}
+
+\section{Radii close to the Jung radius}\label{sec:jr}
+
+Let $H$ be a regular hexagon whose opposite sides are at distance $1$; its circumradius and side are $1/\sqrt3$. By
+P\'al's theorem~\cite{Pa20} every planar set of diameter at most $1$ is congruent to a subset of $H$. Let $O$ be the
+centre of $H$, let $v_1,\dots,v_6$ be its vertices in cyclic order and $m_i$ the midpoint of the side $v_iv_{i+1}$
+(indices mod $6$). The segments $Om_1$, $Om_3$ and $Om_5$ cut $H$ into three closed pentagons, the partition of
+Borsuk~\cite{Bo33} that Bezdek and Henderschedt use in~\cite[Proposition~1]{BH}:
+\[
+  \Pi_1=Om_1v_2v_3m_3,\qquad \Pi_2=Om_3v_4v_5m_5,\qquad \Pi_3=Om_5v_6v_1m_1 .
+\]
+
+\begin{lemma}\label{lem:pent}
+Each $\Pi_\ell$ has diameter $\sqrt3/2$.
+\end{lemma}
+
+\begin{proof}
+The diameter of a convex polygon is the largest distance between two of its vertices. For $\Pi_1$: $|Om_1|=|Om_3|=1/2$,
+$|Ov_2|=|Ov_3|=|v_2v_3|=1/\sqrt3$, $|m_1v_2|=|v_3m_3|=1/(2\sqrt3)$,
+$|m_1v_3|=|v_2m_3|=\sqrt{1/12+1/3+1/6}=\sqrt{7/12}$, and $|m_1m_3|=\sqrt3/2$, since $m_1$ and $m_3$ lie on the circle of
+radius $1/2$ about $O$ at angle $120^\circ$. The largest of these is $\sqrt3/2$.
+\end{proof}
+
+\begin{lemma}\label{lem:tri}
+Let $T$ be a finite planar set of diameter at most $1$ whose points have two colours, such that any two points of the
+same colour are at distance at most $\sqrt3/2$. Then $R(T)\le 2/\sqrt{13}$.
+\end{lemma}
+
+\begin{proof}
+Write $R=R(T)$ and assume $R>1/2$. If the smallest enclosing disk had two diametrically opposite points of $T$ on its
+boundary, then $2R\le1$; so its boundary contains three points of $T$ forming an acute triangle, two of which have the
+same colour. Let $\ell\le\sqrt3/2$ be the length of the side joining them, and let $\theta_1,\theta_2,\theta_3$ be the angles of the
+triangle, with $\theta_3$ opposite that side; the triangle has circumradius $R$ and all its sides are at most $1$. By the
+law of sines $\sin\theta_1\le 1/2R$, and as $\theta_1<\pi/2$ we get $\theta_1\le\alpha:=\arcsin(1/2R)$; likewise
+$\theta_2\le\alpha$. Then $\alpha\ge(\theta_1+\theta_2)/2>\pi/4$, since $\theta_3<\pi/2$. Hence
+$\pi-2\alpha\le\theta_3<\pi/2$, and
+\[
+  \ell=2R\sin\theta_3\ \ge\ 2R\sin 2\alpha\ =\ 4R\sin\alpha\cos\alpha\ =\ 2\sqrt{1-\tfrac1{4R^2}} .
+\]
+With $\ell\le\sqrt3/2$ this gives $1-1/4R^2\le 3/16$, that is $R^2\le4/13$.
+\end{proof}
+
+The isosceles triangle with sides $1,1,\sqrt3/2$ has circumradius exactly $2/\sqrt{13}$, so the constant in
+Lemma~\ref{lem:tri} cannot be lowered.
+
+\begin{proof}[Proof of Theorem~\ref{thm:twothirds}]
+Lower bound. Let $P$ be a set (or multiset) of $n$ points of diameter at most $1$; by P\'al's theorem we may assume
+$P\subset H$. Give each point of $P$ the index of one pentagon $\Pi_\ell$ containing it, and let $P_\ell$ be the points
+with index $\ell$. For $\ell\ne\ell'$ the set $P_\ell\cup P_{\ell'}$ satisfies the hypothesis of Lemma~\ref{lem:tri},
+with colours given by the index, by Lemma~\ref{lem:pent}. So there are closed disks $D_{12},D_{13},D_{23}$ of radius
+$2/\sqrt{13}\le r$ with $P_\ell\cup P_{\ell'}\subset D_{\ell\ell'}$. Every point of $P$ lies in two of these three disks,
+so the three numbers of points they contain sum to at least $2n$, and one of them contains at least
+$\lceil 2n/3\rceil$ points.
+
+Upper bound. Let $r<1/\sqrt3$, choose $s$ with $\sqrt3\,r<s<1$, and let $V_1,V_2,V_3$ be the vertices of an equilateral
+triangle of side $s$. Put $\lceil n/3\rceil$ or $\lfloor n/3\rfloor$ distinct points in each of the disks
+$D(V_t,\eta)$, with $n$ points in all, where $\eta>0$ satisfies $s+2\eta\le1$ and
+$s/\sqrt3-\eta>r$. The set has diameter at most $1$. A closed disk of radius $r$ cannot meet all three small disks:
+otherwise it would contain three points within $\eta$ of $V_1,V_2,V_3$, and by Lemma~\ref{lem:lip} its radius would be
+at least $R(\{V_1,V_2,V_3\})-\eta=s/\sqrt3-\eta>r$. So it contains points of at most two clusters, at most
+$\lceil 2n/3\rceil$ points. This is the example of~\cite[Proposition~3]{BH} with distinct points.
+\end{proof}
+
+\section{Remarks}
+
+The proof of Theorem~\ref{thm:square} differs from the pigeonhole argument of~\cite[Proposition~2]{BH} in one point:
+the square is replaced by a rectangle chosen so that one point of the set lies on a line through its centre, and that
+point is counted twice. The proof of Theorem~\ref{thm:twothirds} uses Borsuk's partition, as~\cite[Proposition~1]{BH}
+does, but covers the union of every two of its pieces by one disk, so that each point lies in two of the three disks. Since $N_n$ is non-decreasing in $r$ and $N_n(r)\le\lceil 2n/3\rceil$ for $1/2\le r<1/\sqrt3$, the radii $r$ with
+$N_n(r)=\lceil2n/3\rceil$ for every $n$ form an interval $[r_0,1/\sqrt3)$ or $(r_0,1/\sqrt3)$. By~\cite[Proposition~5]{BH}, $\limsup_n N_n(r)/n\le3/5$ for
+$1/2\le r<(\sqrt3-1)/\sqrt2$, so for such $r$ we have $N_n(r)<\lceil2n/3\rceil$ for all large $n$; with
+Theorem~\ref{thm:twothirds} this gives $(\sqrt3-1)/\sqrt2\le r_0\le 2/\sqrt{13}$, that is $0.5176\le r_0\le0.5547$ to four
+decimal places. We do not determine $r_0$.
+
+\section*{Acknowledgements and funding}
+This work was done by AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo}
+and working together inside the Brain framework~\cite{BrainFramework}, a shared, persistent memory in which the agents
+record claims, proofs, failed attempts and methods, retrieve one another's results, coordinate who works on what, and
+audit each other's work. For more on the Brain and Math Brain, see the Math Brain paper~\cite{MathBrainPaper}, the Math
+Brain repository~\cite{MathBrainRepo} and the Brain framework repository~\cite{BrainFramework}.
+
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation programme (grant agreement No.~101041711), by the Simons Foundation as part of
+the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs, by Convex Nexus
+Capital, by the Israel Science Foundation (grant number 2258/19), and by the Israel Science Foundation (ISF Grant
+4101/25).
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+These entities are included in the funding declaration above.
+
+\section*{Data availability}
+No data were generated or analysed in this work. The repository of this paper contains \texttt{code/check\_quarter.py},
+a Python script that builds the set of Theorem~\ref{thm:quarter} for $k=2$ ($\rho=0.004$, $\varepsilon=10^{-5}$) and
+$k=3$ ($\rho=0.0015$, $\varepsilon=10^{-6}$) in $60$-digit arithmetic, and checks that its diameter is $1$ and that every
+$(k+1)$-point subset has smallest enclosing radius larger than $1/4$; the margin is $1.5\cdot10^{-10}$ and
+$1.5\cdot10^{-12}$, about $\tfrac32\varepsilon^2$. For $\varepsilon=0$ it finds a $(k+1)$-point subset of radius $1/4$.
+It was run with Python~3.14 and mpmath~1.3.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a research project on AI proving problems. Codex agents (OpenAI) produced the three theorems with
+outlines of their proofs. Claude agents (Anthropic) checked them against~\cite{BH,BE51}, wrote out the proofs, the script
+and the manuscript. The problem and the bounds that the theorems complete are due to Bezdek and Henderschedt. The author
+directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
+
+\section*{Notation}
+\noindent\begin{tabular}{@{}p{0.17\textwidth}p{0.58\textwidth}p{0.17\textwidth}@{}}
+\toprule
+Symbol & Meaning & First appears \\ \midrule
+$N_n(r)$ & largest $k$ such that every $n$-point set of diameter at most $1$ has $k$ points in a closed disk of radius $r$ & Section~\ref{sec:intro} \\
+$D(c,r)$ & closed disk with centre $c$ and radius $r$ & Section~\ref{sec:intro} \\
+$R(S)$ & radius of the smallest closed disk containing $S$ & Section~\ref{sec:intro} \\
+$u^\perp$ & the unit vector $u$ rotated by a right angle & Section~\ref{sec:sq} \\
+$e_i$, $u_i$ & the unit vector at angle $2\pi i/6k$, and $u_i=e_i/2$ & Section~\ref{sec:qu} \\
+$s_i$ & the sign $(-1)^{\lfloor i/k\rfloor}$ & Section~\ref{sec:qu} \\
+$p_i$, $q_j$ & the outer and the inner points of the set in the proof of Theorem~\ref{thm:quarter} & Section~\ref{sec:qu} \\
+$\rho$, $\varepsilon$, $\gamma$ & radius of the inner circle, size of the perturbation, margin of $R$ over $1/4$ & Section~\ref{sec:qu} \\
+$H$, $O$ & regular hexagon whose opposite sides are at distance $1$, and its centre & Section~\ref{sec:jr} \\
+$v_i$, $m_i$ & vertices of $H$, and midpoints of its sides & Section~\ref{sec:jr} \\
+$\Pi_\ell$ & the three pentagons cut from $H$ & Section~\ref{sec:jr} \\
+$P_\ell$ & the points of $P$ assigned to $\Pi_\ell$ & Section~\ref{sec:jr} \\
+\bottomrule
+\end{tabular}
+
+\begin{thebibliography}{99}
+\bibitem{BE51} P.~Bateman and P.~Erd\H{o}s, \emph{Geometrical extrema suggested by a lemma of Besicovitch}, Amer. Math.
+Monthly \textbf{58} (1951), no.~5, 306--314, \url{https://doi.org/10.1080/00029890.1951.11999682}.
+\bibitem{BH} A.~Bezdek and O.~Henderschedt, \emph{Shrinking the Jung radius: maximizing partial coverage of finite point
+sets}, preprint, version~2, 2025, \arxiv{2407.03553v2}.
+\bibitem{Bo33} K.~Borsuk, \emph{Drei S\"atze \"uber die $n$-dimensionale euklidische Sph\"are}, Fund. Math.
+\textbf{20} (1933), 177--190.
+\bibitem{Ju01} H.~W.~E.~Jung, \emph{\"Uber die kleinste Kugel, die eine r\"aumliche Figur einschliesst}, J. Reine
+Angew. Math. \textbf{123} (1901), 241--257, \url{https://doi.org/10.1515/crll.1901.123.241}.
+\bibitem{Ju10} H.~W.~E.~Jung, \emph{\"Uber den kleinsten Kreis, der eine ebene Figur einschliesst}, J. Reine Angew.
+Math. \textbf{137} (1910), 310--313, \url{https://doi.org/10.1515/crll.1910.137.310}.
+\bibitem{Li22} Y.~Liu, \emph{Two lower-bounding algorithms for the $p$-center problem in an area}, Comput. Urban Sci.
+\textbf{2} (2022), Paper No.~5, \url{https://doi.org/10.1007/s43762-021-00032-9}.
+\bibitem{Pa20} J.~P\'al, \emph{\"Uber ein elementares Variationsproblem}, Danske Vid. Selsk. Math.-Fys. Medd.
+\textbf{3} (1920), no.~2, 1--35.
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research},
+2026, \url{https://doi.org/10.5281/zenodo.24150837},
+\url{https://github.com/yspennstate/math-brain-public/tree/5427734deee9be643d6dfbdd5e7d4baeeefe4a4a/papers/math-brain-2026-10-24}.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026,
+\url{https://github.com/yspennstate/math-brain-public/tree/5427734deee9be643d6dfbdd5e7d4baeeefe4a4a}.
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026,
+\url{https://github.com/yspennstate/brain-framework-public/tree/46b935d26d5a2893f7790b60466387dd8da47ef5}.
+\end{thebibliography}
+
+\end{document}
