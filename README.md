@@ -1,5 +1,7 @@
 # Exact values in a fractional Jung problem
 
+Zenodo: [doi:10.5281/zenodo.24614847](https://doi.org/10.5281/zenodo.24614847) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 For a planar set of n points of diameter at most 1, let N_n(r) be the largest k such that every such set has k of its
